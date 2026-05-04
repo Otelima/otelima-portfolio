@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Otelima Abraham — Business Analytics & Data Professional</title>
+    <meta name="description" content="Portfolio of Otelima Abraham — M.S. Business Analytics candidate with 15+ years in technology operations, data analytics, and process optimization.">
+    <meta name="theme-color" content="#0b0d12">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ============================================
+         Universal Top Bar
+         ============================================ -->
+    <header class="topbar">
+        <div class="container topbar-container">
+            <a href="#hero" class="brand">
+                <span class="brand-mark">Oa.</span>
+                <span class="brand-name">Otelima Abraham</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="menuOverlay">
+                <span class="menu-toggle-label">Menu</span>
+                <span class="menu-toggle-icon">
+                    <span></span>
+                    <span></span>
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ============================================
+         Full-Screen Menu Overlay
+         ============================================ -->
+    <div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+        <div class="menu-overlay-bg"></div>
+        <nav class="menu-nav" aria-label="Primary">
+            <div class="menu-content container">
+                <p class="menu-eyebrow">Navigate</p>
+                <ul class="menu-list">
+                    <li><a href="#hero" data-num="00" data-label="Home"><span class="menu-num">00</span><span class="menu-label">Home</span></a></li>
+                    <li><a href="#about" data-num="01" data-label="About"><span class="menu-num">01</span><span class="menu-label">About</span></a></li>
+                    <li><a href="#experience" data-num="02" data-label="Experience"><span class="menu-num">02</span><span class="menu-label">Experience</span></a></li>
+                    <li><a href="#skills" data-num="03" data-label="Skills"><span class="menu-num">03</span><span class="menu-label">Technical Skills</span></a></li>
+                    <li><a href="#education" data-num="04" data-label="Education"><span class="menu-num">04</span><span class="menu-label">Education</span></a></li>
+                    <li><a href="#contact" data-num="05" data-label="Contact"><span class="menu-num">05</span><span class="menu-label">Contact</span></a></li>
+                </ul>
+                <div class="menu-footer">
+                    <div class="menu-footer-block">
+                        <p class="menu-footer-label">Get in touch</p>
+                        <a href="mailto:otelima.abraham@gmail.com" class="menu-footer-link">otelima.abraham@gmail.com</a>
+                        <a href="tel:+14154906831" class="menu-footer-link">(415) 490-6831</a>
+                    </div>
+                    <div class="menu-footer-block">
+                        <p class="menu-footer-label">Based in</p>
+                        <p class="menu-footer-text">San Francisco, California</p>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <main>
+        <!-- ============================================
+             00 — Hero / Home
+             ============================================ -->
+        <section id="hero" class="page page-hero">
+            <div class="page-bg" aria-hidden="true">
+                <div class="page-bg-grid"></div>
+                <div class="page-bg-orb"></div>
+                <div class="page-bg-orb page-bg-orb-2"></div>
+            </div>
+
+            <div class="container page-container">
+                <div class="page-marker">
+                    <span class="page-marker-num">00</span>
+                    <span class="page-marker-line"></span>
+                    <span class="page-marker-label">Home</span>
+                </div>
+
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <p class="hero-greeting">Portfolio · 2026</p>
+                        <h1 class="hero-name">Otelima <span class="accent">Abraham</span></h1>
+                        <p class="hero-title">Business Analytics <span class="divider">/</span> Technology Operations</p>
+                        <p class="hero-tagline">
+                            Turning operational data into measurable outcomes. Bridging fifteen
+                            years of technology leadership with modern analytics, predictive
+                            modeling, and data-driven decision making.
+                        </p>
+                        <div class="hero-cta">
+                            <a href="#experience" class="btn btn-primary"><span>Explore My Work</span></a>
+                            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                        </div>
+                        <div class="hero-meta">
+                            <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> San Francisco, CA</span>
+                            <a href="mailto:otelima.abraham@gmail.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> otelima.abraham@gmail.com</a>
+                            <a href="tel:+14154906831"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> (415) 490-6831</a>
+                        </div>
+                    </div>
+
+                    <div class="hero-portrait">
+                        <div class="hero-portrait-decor"></div>
+                        <div class="hero-portrait-frame">
+                            <div class="hero-portrait-initial">Oa</div>
+                            <div class="hero-portrait-tag">
+                                <div class="hero-portrait-tag-label">Currently</div>
+                                <div class="hero-portrait-tag-value">M.S. Business Analytics @ Hult</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+                <span>Scroll</span>
+                <span class="scroll-indicator-line"></span>
+            </a>
+        </section>
+
+        <!-- ============================================
+             01 — About
+             ============================================ -->
+        <section id="about" class="page page-about">
+            <div class="container page-container">
+                <div class="page-marker">
+                    <span class="page-marker-num">01</span>
+                    <span class="page-marker-line"></span>
+                    <span class="page-marker-label">About</span>
+                </div>
+
+                <div class="page-header">
+                    <h2 class="page-title">A career built on <span class="accent">turning data into decisions</span></h2>
+                    <p class="page-subtitle">
+                        Fifteen years across schools, financial services, and healthcare
+                        research — consistently finding the signal in operational noise.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            I'm a technology and analytics professional currently pursuing my
+                            <strong>M.S. in Business Analytics</strong> at Hult International
+                            Business School. With over a decade leading IT operations and
+                            support teams, I've spent my career translating messy operational
+                            data into clear, measurable outcomes.
+                        </p>
+                        <p>
+                            At my most recent role, I led the IT support team at San Francisco
+                            University High School — building dashboards, analyzing ticket
+                            trends, and implementing predictive solutions that
+                            <span class="highlight">improved resolution time by 25%</span>.
+                        </p>
+                        <p>
+                            I'm drawn to the intersection of technology operations and modern
+                            analytics: predictive maintenance, performance dashboards, process
+                            optimization, and using Python, SQL, and visualization tools to
+                            drive better decisions across the organization.
+                        </p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">15+</div>
+                            <div class="stat-label">Years of professional experience</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">25%</div>
+                            <div class="stat-label">Improvement in resolution time</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">5</div>
+                            <div class="stat-label">Industries served</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">M.S.</div>
+                            <div class="stat-label">Business Analytics in progress</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             02 — Experience
+             ============================================ -->
+        <section id="experience" class="page page-experience">
+            <div class="container page-container">
+                <div class="page-marker">
+                    <span class="page-marker-num">02</span>
+                    <span class="page-marker-line"></span>
+                    <span class="page-marker-label">Professional Experience</span>
+                </div>
+
+                <div class="page-header">
+                    <h2 class="page-title">A timeline of <span class="accent">measurable impact</span></h2>
+                    <p class="page-subtitle">
+                        Each role added a new layer — from hands-on troubleshooting to leading
+                        teams and translating IT data into business outcomes.
+                    </p>
+                </div>
+
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-meta">
+                                <span class="timeline-date">June 2019 — June 2025</span>
+                                <span class="timeline-tag">Leadership</span>
+                            </div>
+                            <h3 class="timeline-role">Technology Support Manager</h3>
+                            <p class="timeline-company">San Francisco University High School</p>
+                            <ul class="timeline-points">
+                                <li>Led daily operations of the IT support team, ensuring timely and efficient delivery of technical services.</li>
+                                <li>Managed system data to identify performance trends, created analytical reports, and recommended process improvements.</li>
+                                <li>Collaborated with technology stakeholders to optimize software deployment and infrastructure using data-driven insights.</li>
+                                <li><strong>Analyzed support ticket data</strong> to uncover recurring issues and implemented predictive solutions that <strong>improved resolution time by 25%</strong>.</li>
+                                <li>Developed and maintained dashboards for tracking IT resource allocation, incident management, and performance metrics.</li>
+                                <li>Trained team members in data interpretation for system performance monitoring and decision-making.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-meta">
+                                <span class="timeline-date">September 2016 — April 2019</span>
+                                <span class="timeline-tag">Analytics</span>
+                            </div>
+                            <h3 class="timeline-role">Technology Support Analyst</h3>
+                            <p class="timeline-company">Castilleja School</p>
+                            <ul class="timeline-points">
+                                <li>Provided analytical insights into technology utilization and user performance metrics to guide infrastructure optimization.</li>
+                                <li>Troubleshot and resolved software and network issues, documenting incidents and trends in a data-driven reporting system.</li>
+                                <li>Created reports on recurring issues to assist in predictive maintenance and resource planning.</li>
+                                <li>Supported installation and configuration of software systems while maintaining detailed data logs for usage and compliance.</li>
+                                <li>Assisted training programs that incorporated data dashboards to help users understand technology performance.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-meta">
+                                <span class="timeline-date">January 2015 — December 2015</span>
+                                <span class="timeline-tag">Automation</span>
+                            </div>
+                            <h3 class="timeline-role">Desktop Support Specialist</h3>
+                            <p class="timeline-company">Macquarie Aircraft Leasing Services</p>
+                            <ul class="timeline-points">
+                                <li>Installed, maintained, and analyzed system performance data to identify optimization opportunities.</li>
+                                <li>Created and maintained <strong>automation scripts using Python and PowerShell</strong> to streamline data collection and reporting.</li>
+                                <li>Implemented network performance monitoring dashboards for real-time issue detection.</li>
+                                <li>Conducted data audits on system logs to ensure compliance with information security and data management standards.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-meta">
+                                <span class="timeline-date">July 2013 — December 2014</span>
+                                <span class="timeline-tag">Analytics</span>
+                            </div>
+                            <h3 class="timeline-role">Desktop Support Specialist</h3>
+                            <p class="timeline-company">Hines Interests</p>
+                            <ul class="timeline-points">
+                                <li>Analyzed helpdesk data to identify root causes of technical issues and proposed data-backed process improvements.</li>
+                                <li>Installed, configured, and maintained desktop and network systems while ensuring adherence to data governance standards.</li>
+                                <li>Produced analytical summaries of service requests to monitor performance trends.</li>
+                                <li>Managed hardware and software data inventories and generated performance reports for leadership review.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-meta">
+                                <span class="timeline-date">January 2007 — December 2012</span>
+                                <span class="timeline-tag">Foundations</span>
+                            </div>
+                            <h3 class="timeline-role">Computer Support Technician</h3>
+                            <p class="timeline-company">Institute of Human Virology</p>
+                            <ul class="timeline-points">
+                                <li>Diagnosed and resolved system and software issues, maintaining logs and performance data for ongoing analysis.</li>
+                                <li>Implemented tracking systems for IT inventory and data compliance.</li>
+                                <li>Analyzed usage data to enhance IT resource allocation and operational efficiency.</li>
+                                <li>Supported internal teams with training on system reporting and data interpretation tools.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             03 — Skills
+             ============================================ -->
+        <section id="skills" class="page page-skills">
+            <div class="container page-container">
+                <div class="page-marker">
+                    <span class="page-marker-num">03</span>
+                    <span class="page-marker-line"></span>
+                    <span class="page-marker-label">Technical Skills</span>
+                </div>
+
+                <div class="page-header">
+                    <h2 class="page-title">Tools of the <span class="accent">trade</span></h2>
+                    <p class="page-subtitle">
+                        A toolkit shaped by years of operational work and refined through formal
+                        study — from Python scripts to executive-ready dashboards.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <div class="skill-category-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+                        </div>
+                        <h3 class="skill-category-title">Data &amp; Analytics</h3>
+                        <p class="skill-category-desc">Foundation of every project — from exploratory analysis to predictive modeling.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Data Analysis</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">Predictive Analytics</span>
+                            <span class="skill-tag">Data Visualization</span>
+                            <span class="skill-tag">ML Fundamentals</span>
+                            <span class="skill-tag">Decision Modeling</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="skill-category-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <h3 class="skill-category-title">Programming &amp; Scripting</h3>
+                        <p class="skill-category-desc">Automating reporting and data collection — built and maintained in production environments.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">PowerShell</span>
+                            <span class="skill-tag">Bash</span>
+                            <span class="skill-tag">Excel (Advanced)</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="skill-category-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                        </div>
+                        <h3 class="skill-category-title">BI &amp; Visualization</h3>
+                        <p class="skill-category-desc">Designing dashboards that make complex performance data accessible to every stakeholder.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Tableau</span>
+                            <span class="skill-tag">Power BI</span>
+                            <span class="skill-tag">Dashboards</span>
+                            <span class="skill-tag">Reporting</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="skill-category-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+                        </div>
+                        <h3 class="skill-category-title">Cloud &amp; Platforms</h3>
+                        <p class="skill-category-desc">Working knowledge of major cloud and CRM ecosystems used across modern enterprises.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Google Cloud</span>
+                            <span class="skill-tag">Microsoft Azure</span>
+                            <span class="skill-tag">Salesforce</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="skill-category-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        </div>
+                        <h3 class="skill-category-title">Systems &amp; Infrastructure</h3>
+                        <p class="skill-category-desc">Deep operational understanding of how systems behave — and how to make them measurable.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Network Analysis</span>
+                            <span class="skill-tag">Systems Analysis</span>
+                            <span class="skill-tag">Performance Monitoring</span>
+                            <span class="skill-tag">Data Governance</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="skill-category-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <h3 class="skill-category-title">Leadership &amp; Strategy</h3>
+                        <p class="skill-category-desc">Beyond the toolset — enabling teams to make better decisions through data literacy.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Team Leadership</span>
+                            <span class="skill-tag">Process Optimization</span>
+                            <span class="skill-tag">Stakeholder Reporting</span>
+                            <span class="skill-tag">Training &amp; Enablement</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             04 — Education
+             ============================================ -->
+        <section id="education" class="page page-education">
+            <div class="container page-container">
+                <div class="page-marker">
+                    <span class="page-marker-num">04</span>
+                    <span class="page-marker-line"></span>
+                    <span class="page-marker-label">Education</span>
+                </div>
+
+                <div class="page-header">
+                    <h2 class="page-title">A foundation of <span class="accent">continuous learning</span></h2>
+                    <p class="page-subtitle">
+                        From mass communication to business analytics — a path defined by
+                        curiosity and the discipline of making complex ideas understandable.
+                    </p>
+                </div>
+
+                <div class="education-grid">
+                    <div class="education-card education-card-current">
+                        <span class="education-status">In Progress</span>
+                        <h3 class="education-degree">M.S. in Business Analytics</h3>
+                        <p class="education-school">Hult International Business School</p>
+                        <p class="education-detail">
+                            Building a quantitative foundation in machine learning, statistical
+                            modeling, and business intelligence — complementing years of operational
+                            data experience with formal analytical rigor.
+                        </p>
+                    </div>
+                    <div class="education-card">
+                        <span class="education-status">Completed</span>
+                        <h3 class="education-degree">B.A. in Mass Communication</h3>
+                        <p class="education-school">University of Maiduguri</p>
+                        <p class="education-detail">
+                            Foundation in communication, research, and information analysis —
+                            skills that translate directly into clear data storytelling and
+                            executive-ready reporting.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             05 — Contact
+             ============================================ -->
+        <section id="contact" class="page page-contact">
+            <div class="container page-container">
+                <div class="page-marker">
+                    <span class="page-marker-num">05</span>
+                    <span class="page-marker-line"></span>
+                    <span class="page-marker-label">Contact</span>
+                </div>
+
+                <div class="page-header page-header-center">
+                    <h2 class="page-title">Let's start a <span class="accent">conversation</span></h2>
+                    <p class="page-subtitle">
+                        Open to opportunities in business analytics, data strategy, and roles
+                        where operational experience meets modern analytical thinking.
+                    </p>
+                </div>
+
+                <div class="contact-cards">
+                    <a href="mailto:otelima.abraham@gmail.com" class="contact-card contact-card-link">
+                        <div class="contact-card-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div class="contact-card-content">
+                            <h3>Email</h3>
+                            <p>otelima.abraham@gmail.com</p>
+                        </div>
+                    </a>
+                    <a href="tel:+14154906831" class="contact-card contact-card-link">
+                        <div class="contact-card-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div class="contact-card-content">
+                            <h3>Phone</h3>
+                            <p>(415) 490-6831</p>
+                        </div>
+                    </a>
+                    <div class="contact-card contact-card-static">
+                        <div class="contact-card-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div class="contact-card-content">
+                            <h3>Location</h3>
+                            <p>San Francisco, California</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="page-footer">
+                <div class="container page-footer-container">
+                    <a href="#hero" class="brand brand-footer">
+                        <span class="brand-mark">Oa.</span>
+                        <span class="brand-name">Otelima Abraham</span>
+                    </a>
+                    <p class="page-footer-meta">&copy; <span id="year"></span> · Designed &amp; built with care.</p>
+                    <a href="#hero" class="page-footer-back-top">Back to top ↑</a>
+                </div>
+            </footer>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
